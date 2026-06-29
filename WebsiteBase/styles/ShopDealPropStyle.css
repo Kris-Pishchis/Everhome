@@ -1,0 +1,139 @@
+.AddBtn {
+    background: #2ecc71;
+    color: #fff;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.2s;
+}
+.CartsShop, .CardsDeals {
+    display: flex;
+    flex-direction: column; 
+    gap: 15px;
+    padding: 20px;
+    border-radius: 5px;
+}
+.ProdCardShope, .CardDeal {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #16191978;
+    border: 1px solid #203525;
+    border-radius: 6px;
+    padding: 12px 20px;
+    gap: 20px;
+}
+.CardImage img {
+    width: 100px;
+    height: 70px;              
+    object-fit: cover;
+    border-radius: 4px;
+    display: block;
+}
+.CardImageDeal{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.CardImageDeal img{
+    filter: invert(100%);
+    width: 80px;
+    height: 80px;              
+    object-fit: contain;
+    display: block;
+}
+.CardImageDeal span{
+    background-color: rgba(0, 98, 255, 0.163);
+    padding: 5%;
+    border-radius: 5px;
+    color: #cfd5d5;
+    font-size: 13px;
+}
+.CardContentShope {
+    flex: 2;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: space-around;
+}
+.CardContentDeal{
+    flex: 2;
+    display: flex;
+    gap: 4px;
+    align-items: center;
+    justify-content: space-around;
+}
+.CardMainContentShope{
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    width: 80%; 
+}
+
+.CardMainContentDeal{
+    padding: 0 1%;
+    display: flex;
+    gap: 4px;
+    width: 80%; 
+    align-items: center;
+    justify-content: space-between;
+}
+.CardTitAddDeal{
+    display: flex;
+    flex-direction: column;
+}
+
+.CardTitle {
+    color: #e0e0e0;
+    font-size: 16px;
+    font-weight: 500;
+}
+.CardDate{
+    color: #ffffff;
+    font-size: 13px;
+}
+.CardAddress {
+    color: #757c7c;
+    font-size: 13px;
+}
+.CardTypeAndPriceDeal{
+    display: flex;
+    flex-direction: column;
+    color: #2b74b9;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+
+.CardPrice {
+    flex: 1;
+    text-align: right;
+    white-space: nowrap;
+    color: #2b74b9;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.ContCardBtnProperty{
+    display: flex;
+    flex-direction: row;
+    gap: 7px;
+}
+
+.CardBtn {
+    padding: 10px 20px;
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #ffffff;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.Delete{
+    background-color: red;
+}

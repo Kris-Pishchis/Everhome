@@ -1,0 +1,118 @@
+/* Основные стили футера */
+.site-footer {
+    background-color: #11141a; /* Глубокий темный цвет под тон нижней части вашего фото */
+    color: rgba(255, 255, 255, 0.7); /* Слегка приглушенный белый текст */
+    font-family: Arial, sans-serif;
+    padding: 60px 0 20px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.05); /* Тонкая незаметная линия сверху */
+}
+
+/* Контейнер для сетки блоков */
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+/* Стилизация отдельных колонок */
+.footer-info {
+    flex: 2; /* Первая колонка с описанием будет чуть шире остальных */
+}
+
+.footer-links, .footer-contacts {
+    flex: 1;
+}
+
+/* Стилизация логотипа в футере */
+.footer-logo {
+    color: #fff;
+    font-size: 22px;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+    line-height: 1;
+}
+
+.footer-logo .logo-bold {
+    font-weight: bold;
+}
+
+.footer-logo .logo-sub {
+    font-size: 11px;
+    color: rgba(255, 255, 255, 0.4);
+    text-transform: lowercase;
+    margin-top: 2px;
+}
+
+.footer-description {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Заголовки колонок */
+.site-footer h3 {
+    color: #fff;
+    font-size: 18px;
+    font-weight: normal;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+/* Ссылки навигации */
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links ul li {
+    margin-bottom: 12px;
+}
+
+.footer-links ul li a {
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.footer-links ul li a:hover {
+    color: #fff; /* Эффект при наведении */
+}
+
+/* Блок контактов */
+.footer-contacts p {
+    font-size: 14px;
+    margin-bottom: 12px;
+    line-height: 1.4;
+}
+
+/* Нижняя тонкая линия и копирайт */
+.footer-bottom {
+    max-width: 1200px;
+    margin: 40px auto 0 auto;
+    padding: 20px 20px 0 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    text-align: center;
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.3);
+}
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column; /* Разворачиваем блоки вертикально в столбик */
+        gap: 30px;
+    }
+    
+    .footer-info, .footer-links, .footer-contacts {
+        flex: none;
+        width: 100%;
+    }
+    
+    .site-footer {
+        padding: 40px 0 20px 0; /* Уменьшаем внутренние отступы */
+    }
+}

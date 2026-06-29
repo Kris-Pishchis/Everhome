@@ -1,0 +1,155 @@
+.FormRegis{
+    width: 40%;
+    background: rgba(20, 20, 20, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 16px;
+    padding: 40px;
+    margin: 4% auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.ContactForm {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 16px;
+    padding: 40px;
+    margin-bottom: 30px;
+}
+
+.FormRegis h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.GroupForm, .GroupLogin {
+    width: 100%;
+    margin-bottom: 25px;
+    position: relative;
+}
+
+.GroupRegis{
+    display: flex;
+    width: 100%;
+    margin-bottom: 25px;
+    position: relative;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.GroupForm input, .GroupLogin input,
+.GroupForm textarea, .DetailsItemContentFull input,
+.DetailsItemContentFull textarea, .ContentWindowBeginDeal input{
+    width: 100%;
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+    color: white;
+    padding: 15px 0 15px 0;
+    font-size: 16px;
+    outline: none;
+    transition: all 0.3s ease;
+    font-family: inherit;
+}
+
+.GroupRegis input{
+    width: 70%;
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+    color: white;
+    padding: 15px 0 15px 0;
+    font-size: 16px;
+    outline: none;
+    transition: all 0.3s ease;
+    font-family: inherit;
+}
+
+.DetailsItemContentFull input, .ContentWindowBeginDeal input, .DetailsItemContentFull textarea{
+    color: #444444;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.GroupForm input::placeholder, .GroupRegis input::placeholder, .GroupLogin input::placeholder,
+.GroupForm textarea::placeholder{
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.DetailsItemContentFull input ::placeholder,
+.DetailsItemContentFull textarea ::placeholder,.ContentWindowBeginDeal input::placeholder {
+    color: #7474746d;
+}
+
+.GroupForm input:focus, .GroupRegis input:focus, .GroupLogin input:focus,
+.GroupForm textarea:focus  {
+    border-bottom-color: #fff;
+    transform: translateY(-2px);
+}
+
+.DetailsItemContentFull input:focus,
+.DetailsItemContentFull textarea:focus,.ContentWindowBeginDeal input:focus{
+    border-bottom-color: #7474746d;
+    transform: translateY(-2px);
+}
+
+.FooterBtn, .BtnRegis {
+    background: linear-gradient(135deg, #fff 0%, #f0f0f0 100%);
+    color: #1a1a1a;
+    border: none;
+    padding: 16px 32px;
+    font-weight: 600;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 50px;
+    width: 50%;
+    margin-top: 10px;
+}
+
+.FooterText {
+    font-size: 0.95rem;
+    line-height: 1.7;
+    color: rgba(255, 255, 255, 0.7);
+    max-width: 400px;
+}
+
+
+.ItemContentFullProp {
+    position: relative;
+    width: 100%;
+    margin-bottom: 20px;
+    color: rgba(60, 60, 60, 0.93);
+}
+
+.ItemContentFullProp select {
+    width: 100%;
+    background: transparent;
+    border: none;
+    color: #333;
+    border-bottom: 1px solid #eaeaea;
+    padding: 15px 0 15px 0;
+    font-size: 16px;
+    outline: none;
+    transition: all 0.3s ease;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.ItemContentFullProp select:focus{
+    border-bottom-color: #7474746d;
+    transform: translateY(-2px);
+}
+
+.ContentWindowBeginDeal{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    font-size: 16px;
+    justify-content: space-between;
+}
+.ContentWindowBeginDeal label{
+    font-size: 16px;
+    color: #333;
+}

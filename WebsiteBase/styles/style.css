@@ -1,0 +1,275 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* border: 1px solid green; */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.142), rgba(0,0,0,0.5)), url(../img/gsdfg\ 1.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    color: white;
+}
+
+header {
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 50px;
+    /* position: sticky;
+    top: 0;
+    z-index: 1000; */
+}
+.Logo {
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+.LogoImg {
+    width: 250px;
+    height: auto;
+    object-fit: contain;
+}
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+}
+
+.Buttons .Buttonsbtn {
+    border: 1px solid white;
+    border-radius: 5px;
+    padding: 10px 20px;
+    text-decoration: none;
+    color: white;
+    margin-left: 10px;
+    transition: 0.3s;
+}
+
+.Buttons .Buttonsbtn:hover {
+    background: white;
+    color: black;
+}
+
+.Find {
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    padding: 5% 10%;
+}
+
+.FindMain {
+    max-width: 800px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    animation: fadeInUp 1s ease;
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.FindMain h1 {
+    font-size: 60px;
+    line-height: 1.2;
+}
+
+.FindMain p {
+    font-size: 20px;
+    opacity: 0.9;
+    margin-bottom: 20px;
+}
+
+.FindBar {
+    border-radius: 20px;
+    width: 100%;
+    max-width: 600px;
+    height: 60px;
+    display: flex;
+    padding: 5px 10px;
+    background-color: white;
+    margin: 0 auto;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.FindBar input {
+    flex-grow: 1;
+    border: none;
+    outline: none;
+    padding: 0 20px;
+    font-size: 16px;
+    border-radius: 20px 0 0 20px;
+}
+
+.FindBar button {
+    background: #050810;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 0 15px;
+    cursor: pointer;
+}
+
+.FindBar button img{
+    filter: invert(100%); 
+}
+
+main {
+    background: linear-gradient(#35393E 0%, #31353A 6%, #050810 74%);
+    padding: 1px 0 50px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+main h2 {
+    color: white;
+    text-align: center;
+    margin-top: 80px;
+    margin-bottom: 20px;
+    font-size: 2.5rem;
+}
+
+.CardHome {
+    width: 100%;
+    max-width: 1400px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
+    gap: 30px;
+    padding: 40px 0 60px 0;
+}
+
+.Card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    height: 430px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    color: #fff;
+}
+
+.LogoHome {
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+}
+
+.LogoHome img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+
+.CardContent {
+    padding: 20px;
+    gap: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.CardContent h3 {
+    margin: 0;
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+
+.price {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #386b8d;
+    margin: 5px 0;
+}
+
+.address {
+    font-size: 0.9rem;
+    opacity: 0.7;
+    margin: 0;
+}
+
+.CardContent .btn {
+    padding: 10px;
+    margin-top: 10%;
+    border: none;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    cursor: pointer;
+}
+
+main .MainBtn {
+    width: auto;
+    min-width: 250px;
+    text-decoration: none;
+    margin: 20px auto 60px;
+    padding: 15px 40px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 12px;
+    background: transparent;
+    color: white;
+    text-align: center;
+    cursor: pointer;
+    font-size: 1.2rem;
+    transition: all 0.3s ease;
+}
+
+
+.MainFooter {
+    width: 100%;
+    background: #050810 74%;
+    color: white;
+    padding: 2% 7%;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.HeadFooter {
+    font-size: clamp(2rem, 5vw, 3.2rem);
+    margin-bottom: 40px;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #fff;
+}
+
+.FirstFooter {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.FooterImage {
+    position: relative;
+}
+
+.FooterImage img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+.SecondFooter {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 400px;
+}

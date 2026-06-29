@@ -1,0 +1,409 @@
+
+/* #region Настройки модального окна */
+.WindowCard, .WindowDealBegin{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.WindowCard.active, .WindowDealBegin.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.WindowCardDealStaff{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+    flex-direction: row;
+    gap: 5%;
+}
+
+.WindowCardDealStaff.active{
+    opacity: 1;
+    visibility: visible;
+}
+
+/* #endregion */
+
+.FullCard {
+    background: #ffffff;
+    width: 90%;
+    max-width: 650px;
+    border-radius: 16px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.25);
+    transform: translateY(-20px);
+    transition: transform 0.3s ease;
+}
+
+.FullCardProp{
+    background: #ffffff;
+    width: 90%;
+    max-width: 850px;
+    border-radius: 16px;
+    display: flex;
+    padding: 4%;
+    flex-direction: column;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.25);
+    transform: translateY(-20px);
+    transition: transform 0.3s ease;
+    max-height: 95vh;
+    overflow-y: auto;
+}
+
+.FullCardDeal{
+    background: #ffffff;
+    color: #1a1a1a;
+    padding: 2%;
+    width: 90%;
+    max-width: 850px;
+    border-radius: 16px;
+    display: flex;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.25);
+    transform: translateY(-20px);
+    transition: transform 0.3s ease;
+}
+
+.WindowCard.active .FullCard {
+    transform: translateY(0);
+}
+
+.CloseCardBtn, .CloseWindowBeginDealBtn {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    background: rgba(255, 255, 255, 0.85);
+    border: none;
+    font-size: 32px;
+    line-height: 1;
+    color: #333;
+    cursor: pointer;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 10;
+    transition: background 0.2s;
+}
+
+.CloseCardBtn:hover, .CloseWindowBeginDealBtn:hover{
+    background: #e6e6e6;
+}
+
+.GroupImgesFull {
+    width: 100%;
+    height: 350px;
+    position: relative;
+    overflow: hidden;
+    background: #f0f0f0;
+    flex-shrink: 0;
+}
+
+.GroupImgesFullProp{
+    padding-bottom: 5%;
+    width: 100%;
+    position: relative;
+    color:#1a1a1a;
+}
+
+.GroupImgesFullProp .AvatarDiv{
+    padding: 2% 0;
+}
+
+.ImgesHomeSlider{
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+    width: 100%;
+    height: 100%;
+}
+
+.slide{
+    width: 100%;
+    height: 100%;
+    flex-shrink: 0;
+}
+
+.slide img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.prev, .next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: bold;
+    z-index: 2;
+}
+
+.prev {
+    left: 10px;
+}
+
+.next {
+    right: 10px;
+}
+
+/* #region Накстройки для крестика и картинок */
+/* Контейнер для одной картинки и крестика */
+.img-wrapper {
+    position: relative;
+    display: inline-block;
+    width: 20%;
+    margin: 5px;
+}
+
+/* Стили для самой картинки внутри контейнера */
+.img-wrapper img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    display: block;
+}
+
+.delete-btn {
+    display: none;
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    background: rgba(0, 0, 0, 0.7);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 25px;
+    height: 25px;
+    cursor: pointer;
+    font-size: 16px;
+    line-height: 22px;
+    text-align: center;
+}
+
+/* Показываем крестик при наведении на контейнер */
+.img-wrapper:hover .delete-btn {
+    background: rgba(0, 0, 0, 0.6);
+    display: block;
+}
+/* #endregion */
+
+.ContentFull {
+    width: 100%;
+    padding: 30px 30px 30px 30px;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+}
+
+.ContentFullDeal{
+    width: 100%;
+    padding: 40px 30px 30px 30px;
+    display: flex;
+    gap: 5%;
+    flex-direction: column;
+    box-sizing: border-box;
+}
+
+.TypeContentFull {
+    align-self: flex-start;
+    background: #e1f5fe;
+    color: #0288d1;
+    padding: 6px 12px;
+    font-size: 12px;
+    font-weight: 600;
+    border-radius: 20px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.TitleContentFull {
+    margin: 0 0 20px 0;
+    font-size: 24px;
+    color: #1a1a1a;
+    font-weight: 700;
+}
+
+.DetailsContentFull {
+    border-top: 1px solid #eaeaea;
+    border-bottom: 1px solid #eaeaea;
+    padding: 20px 0;
+    margin-bottom: auto;
+}
+
+.DetailsContentFullProp{
+    padding: 20px 0;
+    margin-bottom: auto;
+}
+
+.DetailsItemContentFull {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.DetailsItemContentFullPurchase {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+    flex-direction: column;
+}
+
+.DetailsItemContentFull:last-child {
+    margin-bottom: 0;
+}
+
+/* #region Настройка выподающего списка роль */
+.RoleSelect {
+    width: 100%;
+    max-width: 100%;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #e0e0e0; 
+    padding: 12px 0; 
+    font-family: inherit;
+    overflow: hidden;
+    outline: none;
+    font-size: 16px;
+    color: #747474;
+    transition: border-color 0.3s ease;
+}
+
+.RoleSelect:focus {
+    border-bottom-color: #7474746d;
+    transform: translateY(-2px);
+}
+.RoleSelect option {
+    background-color: #ffffff;
+    color: #747474;
+    font-size: 16px;
+}
+/* #endregion */
+
+.DetailsItemLabel {
+    color: #666;
+}
+
+.DetailsItemValue {
+    font-weight: 600;
+    color: #1a1a1a;
+}
+
+.ContentFullFooter {
+    margin-top: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.FullFooterСlientInfo {
+    display: flex;
+    flex-direction: column;
+}
+
+.FullFooterСlientLabel {
+    font-size: 12px;
+    color: #888;
+}
+
+.FullFooterСlientName {
+    font-size: 15px;
+    color: #333;
+    margin-top: 2px;
+    font-weight: 600;
+}
+
+.FullFooterСlientTelephon{
+    font-size: 15px;
+    color: #333;
+    margin-top: 2px;
+}
+
+.BuyBtn, .SellPropertyClientaDeal {
+    background: #1a1a1a;
+    color: #fff;
+    border: none;
+    padding: 16px 32px;
+    font-weight: 600;
+    font-size: 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.PersonalBtn{
+    background: #1a1a1a;
+    color: #fff;
+    border: none;
+    padding: 16px 32px;
+    font-weight: 600;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 8px;
+    width: 50%;
+    margin-top: 10px;
+    text-align: center;
+}
+
+#avatar {
+    opacity: 0;
+    position: absolute;
+    z-index: -1;
+}
+
+@media (max-width: 768px) {
+    .FullCard {
+        flex-direction: column;
+        width: 95%;
+        max-height: 90vh;
+        overflow-y: auto;
+    }
+    .GroupImgesFull, .ContentFull {
+        width: 100%;
+    }
+    .GroupImgesFull {
+        height: 220px;
+        min-height: auto;
+    }
+    .ContentFull {
+        padding: 25px 20px 20px 20px;
+    }
+}
+
+.InfoStaff{
+    color: #1a1a1a;
+}

@@ -1,0 +1,42 @@
+.FilterGroup {
+    display: inline-flex;
+    justify-content: space-around;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 6px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    gap: 4px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    width: 100%;
+    box-sizing: border-box;
+    align-items: center;
+}
+
+.FilterGroup .FilterItem {
+    width: 100%;
+    display: flex;
+}
+
+.FilterGroup input[type="radio"] {
+    display: none;
+}
+
+.FilterGroup label {
+    display: inline-block;
+    width: 100%;
+    padding: 10px 12px;
+    color: rgba(255, 255, 255, 0.6); 
+    font-size: 16px;
+    font-weight: 500;
+    border-radius: 8px;
+    user-select: none;
+    text-align: center;
+}
+
+.FilterGroup .FilterItem input[type="radio"]:checked + label {
+    background: #fff; 
+    color: #1a1a1a;
+    font-weight: 600;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); 
+}
